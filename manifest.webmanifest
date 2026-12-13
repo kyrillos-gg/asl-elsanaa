@@ -1,0 +1,16 @@
+{
+  "name": "أصل الصنعة",
+  "short_name": "أصل الصنعة",
+  "description": "نسخة تجريبية تفاعلية للعرض",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8E5",
+  "theme_color": "#134836",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
